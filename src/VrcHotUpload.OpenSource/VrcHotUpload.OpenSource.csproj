@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net6.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>VrcHotUpload.OpenSource</AssemblyName>
+    <RootNamespace>VrcHotUpload.OpenSource</RootNamespace>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <Version>1.0.0</Version>
+    <Authors>哈基米涵涵涵涵</Authors>
+    <Company>哈基米涵涵涵涵</Company>
+    <Product>VRChat 热上传工具 GitHub 开源版</Product>
+    <Copyright>Copyright (c) 2026 哈基米涵涵涵涵</Copyright>
+    <Description>VRChat 热上传工具 GitHub 开源版 — 作者：哈基米涵涵涵涵。仅本地缓存扫描、VRCA 导出与 AssetRipper 解包，不含联网后端。</Description>
+  </PropertyGroup>
+</Project>
